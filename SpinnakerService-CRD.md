@@ -1,6 +1,6 @@
 ## SpinnakerService CRD
 
-General structure of a sample SpinnakerService manifest file is as follows:
+The following example shows the general structure of a manifest file:
 
 ```
 apiVersion: spinnaker.io/v1alpha1
@@ -26,7 +26,9 @@ spec:
 
 ### spec.spinnakerConfig
 
-Holds the reference to a ConfigMap or Secret that contains Spinnaker configuration files coming from Halyard. Only `configMap` is supported now. Example:
+This file holds the reference to a ConfigMap or Secret that contains Spinnaker configuration files coming from Halyard. Only `configMap` is supported currently. 
+
+Example manifest (`.yaml`) file for SpinnakerService:
 
 ```
 apiVersion: spinnaker.io/v1alpha1
@@ -38,6 +40,10 @@ spec:
     configMap:
       name: spinconfig-v001
 ```
+
+Example configMap that is referenced by the example manifest:
+
+Note that the meatadata.name field in this example matches the spec.spinnakerConfig.configMap.name.  
 
 ```
 apiVersion: v1
@@ -58,7 +64,9 @@ data:
 
 ### spec.expose
 
-This section contains configuration for exposing Spinnaker. Currently only the type `service` is supported for exposing Spinnaker using Kubernetes services. Example:
+This section contains configuration for exposing Spinnaker. Currently only the type `service` is supported for exposing Spinnaker using Kubernetes services. 
+
+Example:
 
 ```
   expose:
@@ -74,7 +82,7 @@ This section contains configuration for exposing Spinnaker. Currently only the t
             "service.beta.kubernetes.io/aws-load-balancer-ssl-ports": "80,443"
 ```
 
-The above configuration will create the following Kubernetes services:
+The above configuration creates the following Kubernetes services:
 
 _spin-deck_
 ```
