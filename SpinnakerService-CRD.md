@@ -36,7 +36,7 @@ metadata:
 spec:
   spinnakerConfig:
     configMap:
-      name: spinconfig-v0001
+      name: spinconfig-v001
 ```
 
 ```
