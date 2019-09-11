@@ -21,7 +21,7 @@ The following example shows the general structure of a manifest file for Spinnak
                 [map of key:value pairs]
 
 **spec.spinnakerConfig**
-Reference to a ConfigMap or Secret that contains Spinnaker configuration files coming from Halyard. Only `configMap` is currently supported. Documentation of this ConfigMap can be found [here](http://./spinnakerconfig).
+Reference to a ConfigMap or Secret that contains Spinnaker configuration files coming from Halyard. Only `configMap` is currently supported. Documentation of this ConfigMap can be found [here](/armory/spinnaker-operator/wiki/SpinnakerConfig).
 
 **spec.expose**
 This section contains configuration for exposing Spinnaker. 
