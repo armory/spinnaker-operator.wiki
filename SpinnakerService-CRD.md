@@ -1,4 +1,3 @@
-# SpinnakerService CRD
 The following example shows the general structure of a manifest file for SpinnakerService:
 
     apiVersion: spinnaker.io/v1alpha1
