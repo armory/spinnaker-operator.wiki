@@ -1,4 +1,3 @@
-# How to contribute to Spinnaker Operator
 We welcome all contributions that make deploying Spinnaker with the operator easier and more fully featured. If your change is a bug fix, just submit a pull request. To propose a deeper change, feel free to open an issue to discuss its impact. In any case, don’t forget to tag [contributors](https://github.com/armory/spinnaker-operator/graphs/contributors).
 
 
