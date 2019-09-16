@@ -13,8 +13,8 @@ The Validation Webhook Controller is used to perform validations and preflight c
 
 
 ```
-    $ k apply -f spinsvc.yaml
-    Error from server: error when creating "deploy/spinnaker/examples/basic/spinsvc.yaml": admission webhook "validating.k8s.io" denied the request: SpinnakerService must be unique per namespace
+$ k apply -f spinsvc.yaml
+Error from server: error when creating "deploy/spinnaker/examples/basic/spinsvc.yaml": admission webhook "validating.k8s.io" denied the request: SpinnakerService must be unique per namespace
 ```
 
 Note that Spinnaker Operator needs to be installed cluster wide as opposed to namespace scoped to be able to run its admission controller.
