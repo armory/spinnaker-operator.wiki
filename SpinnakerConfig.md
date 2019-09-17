@@ -1,29 +1,35 @@
 This is an example ConfigMap that is referenced by SpinnakerService.
 Note that the *metadata.name* field in this example should match *spec.spinnakerConfig.configMap.name* on SpinnakerService manifest.
 
-    apiVersion: v1
-    kind: ConfigMap
-    metadata:
-      name: spinconfig-v001
-    data:
-      config: |
-        name: default
-        version: 1.15.2
-        ...
-      profiles: |
-        gate:
-          default.apiPort: 8085
-      serviceSettings: |
-        gate:
-          artifactId: xxxxx
-      files__profiles__rosco__packer__aws-custom.json: |
-        {
-          "variables": {
-            "docker_source_image": "null",
-            "docker_target_image": null,
-          },
-          ...
-        }
+```yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: spinconfig-v001
+data:
+  config: |
+    name: default
+    version: 1.15.2
+    ...
+
+  profiles: |
+    gate:
+      default.apiPort: 8085
+      ...
+
+  serviceSettings: |
+    gate:
+      artifactId: xxxxx
+
+  files__profiles__rosco__packer__aws-custom.json: |
+    {
+      "variables": {
+        "docker_source_image": "null",
+        "docker_target_image": null,
+      },
+      ...
+    }
+```
 - `config`: the deployment configuration in the same format as in Halyard. For instance, given the following `~/.hal/config`:
     currentDeployment: default
     deploymentConfigurations:
