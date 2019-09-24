@@ -22,7 +22,7 @@ data:
     gate:
       artifactId: xxxxx
 
-  files__profiles__rosco__packer__aws-custom.json: |
+  profiles__rosco__packer__aws-custom.json: |
     {
       "variables": {
         "docker_source_image": "null",
