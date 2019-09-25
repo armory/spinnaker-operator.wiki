@@ -7,7 +7,7 @@ You’ll need the following to set up your environment:
 
 - Golang (1.12+)
 - Operator-sdk (0.8.0+ - optional): Used to invoke code generation tools)
-- Delve (optional for debugging)
+- Delve (optional) to debug
 - A Kubernetes cluster (optional) to try out the operator
 
 
