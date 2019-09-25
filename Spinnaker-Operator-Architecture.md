@@ -22,7 +22,7 @@ Note that Spinnaker Operator needs to be installed cluster wide as opposed to na
 
 ## Reconciler Controller
 
-This controller continuously polls the Kubernetes API server, in order to watch for changes in operator managed resources like SpinnakerService resources, configurations and all running Spinnaker Deployments, for the purpose of making sure that the desired state for Spinnaker matches the current state. 
+This controller continuously polls the Kubernetes API server, in order to watch for changes in operator managed resources like SpinnakerService resources, configurations, and all running Spinnaker Deployments. The purpose of the polling is to ensure that the current state of Spinnaker matches the desired state. 
 
 
 ![](https://cl.ly/dd9e2f5267fd/download/operator-Page-3-2.png)
@@ -31,7 +31,7 @@ This controller continuously polls the Kubernetes API server, in order to watch 
 The Reconciler Controller consists of two main parts:
 
 
-- **ChangeDetectors**: These are responsible for comparing the desired Spinnaker state with the current state. Desired state is taken from the manifest definitions of `SpinnakerService` and its referenced ConfigMap or Secret, and current state is taken from `Spi``nnakerService` status and running Spinnaker Deployments and Services.
+- **ChangeDetectors**: These are responsible for comparing the current state of Spinnaker and the desired state. Desired state is taken from the manifest definitions of `SpinnakerService` and its referenced ConfigMap or Secret. Current state is taken from `SpinnakerService` status and running Spinnaker Deployments and Services.
 
 
 - **Transformers**: These perform 2 types of transformations:
