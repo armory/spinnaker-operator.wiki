@@ -18,7 +18,7 @@ data:
       default.apiPort: 8085
       ...
 
-  serviceSettings: |
+  service-settings: |
     gate:
       artifactId: xxxxx
 
@@ -63,13 +63,13 @@ data:
     ```
 Profile data must be YAML parseable.
 
-- `data.serviceSettings`: the content of the service settings file (`~/.hal/<deployment>/service-settings/`) by service name, e.g.:
+- `data.service-settings`: the content of the service settings file (`~/.hal/<deployment>/service-settings/`) by service name, e.g.:
     ```yaml
     data:
-      serviceSettings: |
+      service-settings: |
         gate:
           artifactId: xxxxx
     ```
 Service settings data must be YAML parseable.
 
-- `<relative path to other file>`: Other supporting files with a path relative to the main deployment. The file path is encoded with `__` as a path separator. This includes other profile files such as a custom packer template in `profiles__rosco__packer__aws-custom.json`. These files are not parsed.
+- `data.<relative path to other file>`: Other supporting files with a path relative to the main deployment. The file path is encoded with `__` as a path separator. This includes other profile files such as a custom packer template in `profiles__rosco__packer__aws-custom.json`. These files are not parsed.
