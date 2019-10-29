@@ -125,7 +125,7 @@ spec:
 
 === `.spec.spinnakerConfig`
 
-==== `config`
+==== `.spec.spinnakerConfig.config`
 Contents of a deployment found in a halconfig `.deploymentConfigurations[0]`.
 
 A notable key is `.spec.spinnakerConfig.config.version`.
