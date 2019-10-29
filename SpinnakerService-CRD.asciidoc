@@ -1,6 +1,6 @@
 ifdef::env-github[]
 :tip-caption: :bulb:
-:note-caption: :notepad:
+:note-caption: :memo:
 :important-caption: :heavy_exclamation_mark:
 :caution-caption: :fire:
 :warning-caption: :warning:
