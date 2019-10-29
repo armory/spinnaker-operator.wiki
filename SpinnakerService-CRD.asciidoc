@@ -138,7 +138,7 @@ NOTE: All services will be parsed as YAML except __Deck__, in which there's a ne
 ===== `deck.settings-local.js`
 This section contents of `~/.hal/default/profiles/settings-local.js`.
 
-Use the `|` YAML symbol to indicate a block-style multiline string
+TIP: Use the `|` YAML symbol to indicate a block-style multiline string
 
 
 === `expose`
