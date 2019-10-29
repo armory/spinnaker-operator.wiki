@@ -153,7 +153,9 @@ deploymentConfigurations:
       rootFolder: front50
 ----
 
-We'll need to indent it twice (4 spaces) because we're putting it in `.spec.spinnakerConfig`. Here's the example of what it looks like:
+We'll need to indent it twice (4 spaces) because we're putting it in `.spec.spinnakerConfig`.
+
+Here's the example of what it looks like:
 
 [source,yaml]
 ----
