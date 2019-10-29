@@ -130,9 +130,9 @@ Contents of a deployment found in a halconfig `.deploymentConfigurations[0]`.
 
 NOTE: A notable key is `.spec.spinnakerConfig.config.version`.
 
-given the following `~/.hal/config`:
+given the following:
 
-.`~/.hal/config`
+.`~/.hal/config` file
 [source,yaml]
 ----
 currentDeployment: default
