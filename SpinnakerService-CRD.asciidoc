@@ -130,6 +130,18 @@ Contents of a deployment found in a halconfig `.deploymentConfigurations[0]`.
 
 NOTE: A notable key is `.spec.spinnakerConfig.config.version`.
 
+given the following `~/.hal/config`:
+
+[source,yaml]
+----
+currentDeployment: default
+deploymentConfigurations:
+- name: default
+  version: 1.15.2
+  providers:
+  ...
+----
+
 ==== `profile`
 This section contains the YAML of each service's profile.
 
