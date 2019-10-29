@@ -128,7 +128,7 @@ spec:
 ==== `config`
 Contents of a deployment found in a halconfig `.deploymentConfigurations[0]`.
 
-A notable key is `.spec.spinnakerConfig.config.version`.
+NOTE: A notable key is `.spec.spinnakerConfig.config.version`.
 
 ==== `profile`
 This section contains the YAML of each service's profile.
