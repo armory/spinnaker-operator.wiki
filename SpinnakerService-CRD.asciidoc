@@ -127,8 +127,8 @@ This section really only contains `spinnakerConfig`.
 
 === `spinnakerConfig`
 There's two keys that we can configure:
-- `config`
-- `expose`
+* `config`
+* `expose`
 
 
 ==== `config`
