@@ -123,44 +123,44 @@ spec:
 
 == `.spec`
 
-=== `.spec.spinnakerConfig`
+=== `spinnakerConfig`
 
-==== `.spec.spinnakerConfig.config`
+==== `config`
 Contents of a deployment found in a halconfig `.deploymentConfigurations[0]`.
 
 A notable key is `.spec.spinnakerConfig.config.version`.
 
-==== `.spec.spinnakerConfig.profile`
+==== `profile`
 This section contains the YAML of each service's profile.
 
 NOTE: All services will be parsed as YAML except __Deck__, in which there's a nested key `settings-local.js`.
 
-===== `.spec.spinnakerConfig.profile.deck.settings-local.js`
+===== `deck.settings-local.js`
 This section contents of `~/.hal/default/profiles/settings-local.js`.
 
 Use the `|` YAML symbol to indicate a block-style multiline string
 
 
-=== `.spec.spinnakerConfig.expose`
+=== `expose`
 This section contains configuration for exposing Spinnaker.
 
 
-==== `.spec.spinnakerConfig.expose.type`
+==== `type`
 How Spinnaker will be exposed.
 Only `service` is currently supported for using Kubernetes services.
 
-===== `.spec.spinnakerConfig.expose.service`
+===== `service`
 Service Configuration
 
-====== `.spec.spinnakerConfig.expose.service.type`
+====== `type`
 Matches a valid kubernetes service type (i.e. `LoadBalancer`, `NodePort`, `ClusterIP`).
 
 IMPORTANT: `LoadBalancer` is the only supported type currently.
 
-====== `.spec.spinnakerConfig.expose.service.annotations`
+====== `annotations`
 Map containing any annotation to be added to Gate (API) and Deck (UI) services.
 
-====== `.spec.spinnakerConfig.expose.service.overrides`
+====== `overrides`
 Map with key: Spinnaker service name (`gate` or `deck`), and value: structure for overriding the service type and specifying extra annotations.
 By default, all services will receive the same annotations.
 You can override annotations for a Deck (UI) or Gate (API) services.
