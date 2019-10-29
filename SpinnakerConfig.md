@@ -1,4 +1,4 @@
-This is an example ConfigMap that is referenced by SpinnakerService. https://github.com/armory/spinnaker-operator/blob/master/operator-version
+This is an example ConfigMap that is referenced by SpinnakerService.
 
 > Note that the **metadata.name** field in this example should match **spec.spinnakerConfig.configMap.name** on SpinnakerService manifest.
 
