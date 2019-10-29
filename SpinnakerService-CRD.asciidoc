@@ -135,12 +135,15 @@ This section contains the YAML of each service's profile.
 
 NOTE: All services will be parsed as YAML except __Deck__, in which there's a nested key `settings-local.js`.
 
-===== `deck.settings-local.js`
+===== `.spec.spinnakerConfig.profile.deck.settings-local.js`
 This section contents of `~/.hal/default/profiles/settings-local.js`.
+
 Use the `|` YAML symbol to indicate a block-style multiline string
+
 
 === `expose`
 This section contains configuration for exposing Spinnaker.
+
 
 ==== `type`
 How Spinnaker will be exposed.
