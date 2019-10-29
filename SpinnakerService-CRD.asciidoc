@@ -132,6 +132,7 @@ NOTE: A notable key is `.spec.spinnakerConfig.config.version`.
 
 given the following `~/.hal/config`:
 
+.`~/.hal/config`
 [source,yaml]
 ----
 currentDeployment: default
