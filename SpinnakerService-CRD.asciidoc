@@ -139,10 +139,12 @@ Use the `|` YAML symbol to indicate a block-style multiline string
 === `expose`
 This section contains configuration for exposing Spinnaker.
 
-==== `type` - How Spinnaker will be exposed.
+==== `type`
+How Spinnaker will be exposed.
 Only `service` is currently supported for using Kubernetes services.
 
-===== `service` - Service Configuration
+===== `service`
+Service Configuration
 
 ====== `type`
 Matches a valid kubernetes service type (i.e. `LoadBalancer`, `NodePort`, `ClusterIP`).
