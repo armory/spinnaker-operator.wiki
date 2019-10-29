@@ -130,7 +130,7 @@ Contents of a deployment found in a halconfig `.deploymentConfigurations[0]`.
 
 A notable key is `.spec.spinnakerConfig.config.version`.
 
-==== `profile`
+==== `.spec.spinnakerConfig.profile`
 This section contains the YAML of each service's profile.
 
 IMPORTANT: All services will be parsed as YAML except __Deck__, in which there's a nested key `settings-local.js`.
