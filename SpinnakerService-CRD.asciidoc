@@ -137,10 +137,26 @@ given the following `~/.hal/config`:
 currentDeployment: default
 deploymentConfigurations:
 - name: default
-  version: 1.15.2
-  providers:
-  ...
+  version: 1.15.1
+  persistentStorage:
+    persistentStoreType: s3
+    s3:
+      bucket: mybucket
+      rootFolder: front50
 ----
+
+the result to put into the config looks like:
+
+[source,yaml]
+----
+      version: 1.15.1
+      persistentStorage:
+        persistentStoreType: s3
+        s3:
+          bucket: mybucket
+          rootFolder: front50
+----
+
 
 ==== `profile`
 This section contains the YAML of each service's profile.
